@@ -1,0 +1,1 @@
+import type { CapacitorConfig } from '@capacitor/cli'; const config:CapacitorConfig={appId:'do.edu.geosensores.isw307',appName:'GeoSensores ISW-307',webDir:'www'}; export default config;

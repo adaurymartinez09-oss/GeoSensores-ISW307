@@ -1,0 +1,1 @@
+Enlace real del video 2-3 minutos: [PEGAR URL]. Mostrar GPS, mapa, rastreo, geocerca dentro/fuera, acelerómetro y manejo de error.

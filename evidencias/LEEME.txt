@@ -1,0 +1,4 @@
+﻿Las evidencias visuales del funcionamiento de GeoSensores ISW-307 se encuentran integradas en el documento:
+documentacion/Informe_GeoSensores_ISW307.docx
+
+El informe contiene las capturas de las pruebas realizadas.
